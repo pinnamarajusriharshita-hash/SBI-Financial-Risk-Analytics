@@ -1,0 +1,10 @@
+Data Source: State Bank of India (SBI)
+Dataset: Financial Highlights – Past 5 Years
+Source: Official SBI Investor Relations Website
+
+URL:
+https://sbi.bank.in/en/web/investor-relations/sbi-financial-highlights-past-5
+
+Extraction Method: Power BI Web Connector
+Data Transformation: Power Query
+Purpose: Educational and portfolio analysis
